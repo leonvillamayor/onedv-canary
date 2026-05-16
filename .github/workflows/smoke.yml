@@ -1,0 +1,13 @@
+name: smoke
+on:
+  push:
+    branches: [main]
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "onedv canary success path"
+      - run: echo "GH_WORKFLOW=$GITHUB_WORKFLOW"
+      - run: ls -la
